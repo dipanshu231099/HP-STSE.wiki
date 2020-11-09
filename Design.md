@@ -65,6 +65,8 @@ This document is intended for programmers and testers.
 ### Scalability  
 Students_[year] and Students_Application_[year] tables will be made for respective years for faster queries. Old tables can also be deleted if Admin wish to reduce storage requirement.
 
+### E-R model
+![ER model](https://github.com/dipanshu231099/HP-STSE/blob/master/public/images/ER-model.png)
 
 # 5 Performance
 - Scalability of application can be achieved by various means like - sharding and caching of database, multiple servers with load balancer but in lack of access to custom architecture we are bound to use the provided services.
