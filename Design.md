@@ -16,6 +16,7 @@ This document is intended for programmers and testers.
 
 # 2 Detailed Design
 ## 2.1 Architecture
+![architecture](https://github.com/dipanshu231099/HP-STSE/tree/master/public/images/architecture.png)
 
 ## 2.2 Interfaces/Workflow
 ### Registration
