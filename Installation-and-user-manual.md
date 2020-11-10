@@ -38,7 +38,7 @@ This will install php-mysqli for database-PHP connection
 
 ![](https://github.com/dipanshu231099/HP-STSE/blob/ujjwalsoni1707-patch-1/public/images/home_page.png)
 ***
-    * Sign up - After entering the email address for otp verification, the account registration page opens where you need to enter details and the otp received on the entered email.
+* Sign up - After entering the email address for otp verification, the account registration page opens where you need to enter details and the otp received on the entered email.
 ***
 ![](https://github.com/dipanshu231099/HP-STSE/blob/ujjwalsoni1707-patch-1/public/images/pic1.png)
 ***
@@ -49,11 +49,4 @@ This will install php-mysqli for database-PHP connection
     * Clicking "Fill application form" button will land you to fill the application form. To submit application click Submit Application form button. 
 ***
 ![](https://github.com/dipanshu231099/HP-STSE/blob/ujjwalsoni1707-patch-1/public/images/pic3.png)
-***
 
-
-
-
-***
-
-***
