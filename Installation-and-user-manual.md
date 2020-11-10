@@ -33,6 +33,9 @@ This will install php-mysqli for database-PHP connection
 * Homepage of the website<br>
     * Homepage show three options for Login for our three type of users- Students, School, Admin. It also shows a option "Sign up" for signing up a new id for students for using first time.
     * Login as student/School/Admin- The interface let user enter their credentials to log into their accounts.
+
+***
+
 ![](https://github.com/dipanshu231099/HP-STSE/blob/ujjwalsoni1707-patch-1/public/images/home_page.png)
     * Sign up - After entering the email address for otp verification, the account registration page opens where you need to enter details and the otp received on the entered email.
 ![](https://github.com/dipanshu231099/HP-STSE/blob/ujjwalsoni1707-patch-1/public/images/pic1.png)
@@ -45,3 +48,7 @@ This will install php-mysqli for database-PHP connection
 
 
 
+
+***
+
+***
