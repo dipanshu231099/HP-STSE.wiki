@@ -37,14 +37,19 @@ This will install php-mysqli for database-PHP connection
 ***
 
 ![](https://github.com/dipanshu231099/HP-STSE/blob/ujjwalsoni1707-patch-1/public/images/home_page.png)
+***
     * Sign up - After entering the email address for otp verification, the account registration page opens where you need to enter details and the otp received on the entered email.
+***
 ![](https://github.com/dipanshu231099/HP-STSE/blob/ujjwalsoni1707-patch-1/public/images/pic1.png)
+***
 ![](https://github.com/dipanshu231099/HP-STSE/blob/ujjwalsoni1707-patch-1/public/images/pic2.png)
+***
 * Dashboard after signing up for students. 
     * If the students has not filled the form yet it will show "Fill application form" button to fill the form
     * Clicking "Fill application form" button will land you to fill the application form. To submit application click Submit Application form button. 
+***
 ![](https://github.com/dipanshu231099/HP-STSE/blob/ujjwalsoni1707-patch-1/public/images/pic3.png)
-  
+***
 
 
 
