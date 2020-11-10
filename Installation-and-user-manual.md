@@ -33,13 +33,15 @@ This will install php-mysqli for database-PHP connection
 * Homepage of the website<br>
     * Homepage show three options for Login for our three type of users- Students, School, Admin. It also shows a option "Sign up" for signing up a new id for students for using first time.
     * Login as student/School/Admin- The interface let user enter their credentials to log into their accounts.
-    * Sign up - After entering the email address for otp verification, the account registration page opens where you need to enter details and the otp received on the entered email.
 ![](https://github.com/dipanshu231099/HP-STSE/blob/ujjwalsoni1707-patch-1/public/images/home_page.png)
+    * Sign up - After entering the email address for otp verification, the account registration page opens where you need to enter details and the otp received on the entered email.
+![](https://github.com/dipanshu231099/HP-STSE/blob/ujjwalsoni1707-patch-1/public/images/pic1.png)
+![](https://github.com/dipanshu231099/HP-STSE/blob/ujjwalsoni1707-patch-1/public/images/pic2.png)
 * Dashboard after signing up for students. 
     * If the students has not filled the form yet it will show "Fill application form" button to fill the form
     * Clicking "Fill application form" button will land you to fill the application form. To submit application click Submit Application form button. 
-
-    
+![](https://github.com/dipanshu231099/HP-STSE/blob/ujjwalsoni1707-patch-1/public/images/pic3.png)
+  
 
 
 
