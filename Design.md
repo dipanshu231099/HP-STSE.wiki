@@ -39,8 +39,8 @@ This document is intended for programmers and testers.
 - Form constraints are achieved with HTML, JavaScript
 - Details are added to RDBMS table for applications.
 
-### Approval of application by Principal
-- Schools receive the application form of the students linked to that school.
+### Approval of application by School
+- Schools receive the application form of the students linked to that school and can view all applications by status achieved by querying the database with status field.
 - If Principal approves the application, status of the application is updated in database, admin receives the application for approval and student is sent a mail with PHPMailer about the update.
 - If Principal rejects the application, reason/reasons of rejection are taken as feedback from Principal, status of application is updated accordingly and a mail is sent to student with PHPMailer with the reasons why his/her application was not approved.
 
