@@ -42,7 +42,7 @@ This document is intended for programmers and testers.
 ### Approval of application by Principal
 - Schools receive the application form of the students linked to that school.
 - If Principal approves the application, status of the application is updated in database, admin receives the application for approval and student is sent a mail with PHPMailer about the update.
-- If Principal rejects the application, reason/reasons of rejection are taken as feedback from Principal, status of application remain same and a mail is sent to student with PHPMailer with the reasons why his/her application was not approved.
+- If Principal rejects the application, reason/reasons of rejection are taken as feedback from Principal, status of application is updated accordingly and a mail is sent to student with PHPMailer with the reasons why his/her application was not approved.
 
 ### Approval by Admin
 - If admin approves application, the student is sent a mail with PHPMailer that his/her application is accepted and is eligible to sit in examination.
