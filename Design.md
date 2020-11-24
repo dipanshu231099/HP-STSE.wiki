@@ -72,9 +72,3 @@ Students_[year] and Students_Application_[year] tables will be made for respecti
 # 5 Performance
 - Scalability of application can be achieved by various means like - sharding and caching of database, multiple servers with load balancer but in lack of access to custom architecture we are bound to use the provided services.
 - Database design tries to achieve scalability by making Students table for each year to reduce query time.
-
-
-## 6 Some major tasks pending to be well designed:
-- admit card
-- deadline of submission
-- Special category proof files(external data)
