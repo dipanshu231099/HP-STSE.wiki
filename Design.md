@@ -58,10 +58,14 @@ This document is intended for programmers and testers.
 # 4 External Data
 ## 4.1 Database
 ### Tables
-- Admin, Schools, Students_[year], Students_Application_[year] where [year] is corresponding year of examination
+- Admin, Schools, Students_[year], Students_Application_[year] , Exam_Centers where [year] is corresponding year of examination
 
 - Students_[year] - Email-id is primary key
 - School - ID assigned by Admin is the primary key
+- The tables description of "Schools" table<br>
+
+
+
 
 ### Scalability  
 Students_[year] and Students_Application_[year] tables will be made for respective years for faster queries. Old tables can also be deleted if Admin wish to reduce storage requirement.
