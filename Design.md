@@ -62,9 +62,12 @@ This document is intended for programmers and testers.
 
 - Students_[year] - Email-id is primary key
 - School - ID assigned by Admin is the primary key
-- The tables description of "Schools" table<br>
-
-
+- The tables description of "Schools" table<br>![](https://github.com/ayushman2001/ADP_2019/blob/master/SCHOOL.png)
+- The tables description of "Admin" table<br>![](https://github.com/ayushman2001/ADP_2019/blob/master/admin.png)
+- The tables description of "Students_2020" table<br>![](https://github.com/ayushman2001/ADP_2019/blob/master/Students_2020.png)
+- The tables description of "Schools_Application_2020" table<br>![](https://github.com/ayushman2001/ADP_2019/blob/master/Students_App_2020.png)
+- The tables description of "Exam_Centers" table<br>![](https://github.com/ayushman2001/ADP_2019/blob/master/examC.png)
+- Various Procedures like Allot_pref_centers() , Allot_rem_centers() are written to allocate examination centers as per preference given by the student. If two or more student asked for same place then allocation is done on first come first serve basis.  
 
 
 ### Scalability  
